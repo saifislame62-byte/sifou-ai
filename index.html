@@ -1,0 +1,128 @@
+﻿<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Sifou AI | توليد صور بالذكاء الاصطناعي</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0b0f;
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 30px;
+    background: linear-gradient(90deg, #6a00ff, #00e0ff);
+    color: black;
+}
+
+h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.container {
+    padding: 40px 20px;
+}
+
+textarea {
+    width: 90%;
+    max-width: 500px;
+    height: 100px;
+    border-radius: 10px;
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+}
+
+select, button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+button {
+    background: #6a00ff;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00e0ff;
+    color: black;
+}
+
+.image-box {
+    margin-top: 30px;
+}
+
+.image-box img {
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #6a00ff;
+}
+
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    font-size: 14px;
+    opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🎨 Sifou AI</h1>
+<p>توليد صور بالذكاء الاصطناعي</p>
+</header>
+
+<div class="container">
+<h2>اكتب وصف الصورة</h2>
+
+<textarea id="prompt" placeholder="مثال: محارب أنمي يحمل سيفًا ناريًا..."></textarea>
+
+<br>
+
+<select id="style">
+<option>Anime</option>
+<option>Gaming</option>
+<option>Realistic</option>
+<option>Horror</option>
+<option>Fantasy</option>
+</select>
+
+<br>
+
+<button onclick="generateImage()">🚀 توليد الصورة</button>
+
+<div class="image-box" id="result"></div>
+</div>
+
+<footer>
+© 2025 Sifou AI – All Rights Reserved
+</footer>
+
+<script>
+function generateImage() {
+    const result = document.getElementById("result");
+    result.innerHTML = "<p>⏳ جاري توليد الصورة...</p>";
+
+    setTimeout(() => {
+        result.innerHTML = `
+        <img src="https://picsum.photos/400?random=${Math.random()}">
+        <p>⚠️ هذه صورة تجريبية — اربط API لاحقًا</p>
+        `;
+    }, 2000);
+}
+</script>
+
+</body>
+</html>
